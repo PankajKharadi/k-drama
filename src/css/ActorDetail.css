@@ -1,0 +1,142 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    background:#111;
+    color:white;
+    font-family:Arial;
+}
+
+.details{
+    width:90%;
+    margin:50px auto;
+}
+
+.top-section{
+
+display:flex;
+gap:50px;
+align-items:flex-start;
+margin-top: 80px;
+
+}
+
+.actor-image{
+
+width:320px;
+border-radius:15px;
+box-shadow:0 10px 25px rgba(0,0,0,.5);
+
+}
+
+.actor-info{
+
+flex:1;
+
+}
+
+.actor-info h1{
+
+font-size:42px;
+margin-bottom:20px;
+
+}
+
+.actor-info p{
+
+line-height:1.8;
+color:#d1d1d1;
+margin-bottom:20px;
+
+}
+
+.info{
+
+margin-top:20px;
+
+}
+
+.info h3{
+
+margin-bottom:12px;
+font-size:20px;
+
+}
+
+.info span{
+
+color:#ff4d6d;
+
+}
+
+.drama-title{
+
+font-size:32px;
+margin-bottom:30px;
+
+}
+
+.drama-container{
+
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+gap:25px;
+
+}
+
+.drama-card{
+
+background:#1b1b1b;
+border-radius:10px;
+overflow:hidden;
+transition:.3s;
+
+}
+
+.drama-card:hover{
+
+transform:scale(1.05);
+
+}
+
+.drama-card img{
+
+width:100%;
+height:320px;
+object-fit:cover;
+
+}
+
+.drama-card h3{
+
+padding:15px;
+text-align:center;
+
+}
+
+@media(max-width:900px){
+
+.top-section{
+
+flex-direction:column;
+align-items:center;
+text-align:center;
+
+}
+
+.actor-image{
+
+width:260px;
+
+}
+
+.actor-info h1{
+
+font-size:34px;
+
+}
+
+}
