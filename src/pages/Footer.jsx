@@ -11,15 +11,16 @@ export const Footer = () => {
           <p>
             Watch and discover the latest Korean dramas, trending series, and your all-time favorites.
           </p>
+          <p className="copyright">
+            © 2026 KDramaHub. All Rights Reserved by Pankaj.
+          </p>
         </div>
 
       </div>
 
       <hr />
 
-      <p className="copyright">
-        © 2026 KDramaHub. All Rights Reserved by Pankaj.
-      </p>
+
 
     </footer>
   );
