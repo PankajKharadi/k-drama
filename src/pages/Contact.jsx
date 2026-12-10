@@ -35,7 +35,7 @@ export const Contact = () => {
         "6f74LAFlWVt7YWaLq"
       )
       .then(() => {
-        alert("Message Sent Successfully!");
+        alert("Are you sure to sent!");
   
         setUser({
           name: "",
