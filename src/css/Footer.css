@@ -69,3 +69,38 @@ hr{
     text-align:center;
     color:#888;
 }
+
+.footer {
+    background: #111;
+    color: white;
+    padding: 20px 8%;
+    margin-top: auto;
+}
+
+.footer-container {
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.footer-logo h2 {
+    color: #ff2d55;
+    margin-bottom: 8px;
+}
+
+.footer-logo p {
+    color: #bdbdbd;
+    line-height: 22px;
+    margin: 5px 0;
+}
+
+.copyright {
+    color: #888;
+    font-size: 14px;
+}
+
+hr {
+    margin: 15px 0 0;
+    border: 1px solid #333;
+}
